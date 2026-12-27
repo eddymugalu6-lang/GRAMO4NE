@@ -1,0 +1,39 @@
+GRAMO4NE — PHONE-ONLY INSTALLATION GUIDE
+
+You do not need a PC to try GRAMO4NE as an installable web app (PWA).
+
+IMPORTANT: A PWA is not a native APK. It installs through Chrome's "Add to Home screen" / "Install app" feature. It can open like an app, cache its interface for offline use, and play audio files you select from your phone. YouTube searches open the official YouTube experience.
+
+STEP 1 — PUT THE PROJECT ONLINE
+The app needs an HTTPS website address for reliable PWA installation and service-worker caching. A ZIP file by itself cannot be installed as a PWA.
+
+A possible phone-only route:
+1. Open GitHub in Chrome and create/sign in to an account.
+2. Create a new public repository named gramo4ne.
+3. Upload the contents of the GRAMO4NE folder (not the outer folder itself).
+4. In repository Settings, open Pages.
+5. Under Build and deployment, choose Deploy from a branch.
+6. Choose the main branch and root folder, then Save.
+7. Wait for GitHub Pages to publish the site. The address will look like https://YOUR-USERNAME.github.io/gramo4ne/
+
+STEP 2 — INSTALL ON ANDROID
+1. Open the published HTTPS address in Chrome on your phone.
+2. Wait for the page to load.
+3. Open Chrome's three-dot menu.
+4. Tap Install app or Add to Home screen, if offered.
+5. Confirm. GRAMO4NE should appear on your home screen.
+
+STEP 3 — USE IT
+- YouTube tab: search for a song or artist; results open in YouTube.
+- My music tab: choose audio files stored on your phone.
+- Tap a track to play it.
+- Theme button: switch between purple/black and AMOLED black.
+
+LIMITATIONS TO KNOW
+- YouTube audio is not extracted, downloaded, or played secretly in the background.
+- Offline listening is for audio files you have rights to use and select from your device.
+- Browser-selected files may need to be selected again if temporary access is cleared.
+- Background playback, lock-screen controls, persistent media library access, and a signed APK require further native Android development/testing.
+- Keep the original GRAMO4NE v2 gramophone icon assets unchanged.
+
+If GitHub's mobile upload interface is difficult, use its browser desktop-site option. You can also ask someone you trust to help with the one-time upload; no PC is required if the phone browser can upload the files.

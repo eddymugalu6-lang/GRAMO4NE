@@ -1,0 +1,11 @@
+{
+  "appId": "com.gramo4ne.music",
+  "appName": "GRAMO4NE",
+  "webDir": ".",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

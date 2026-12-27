@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#09070f">
+<title>GRAMO4NE Music</title>
+<link rel="manifest" href="manifest.webmanifest">\n<link rel="icon" href="icons/icon-192.png">\n<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img class="brand-mark-img" src="icons/icon-192.png" alt=""><div><b>GRAMO<span>4</span>NE</b><small>MUSIC</small></div></div>
+  <button id="themeBtn" class="icon-btn" aria-label="Change theme">◐</button>
+</header>
+<main>
+  <section class="welcome">
+    <p class="eyebrow">YOUR SOUND. YOUR WORLD.</p>
+    <h1>Feel every<br><em>frequency.</em></h1>
+    <p class="muted">Discover music on YouTube or play audio saved on your device.</p>
+  </section>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="home">Home</button>
+    <button class="tab" data-tab="youtube">YouTube</button>
+    <button class="tab" data-tab="library">My music</button>
+  </nav>
+
+  <section id="home" class="panel active">
+    <div class="section-head"><h2>Start listening</h2><span class="tag">GRAMO4NE</span></div>
+    <div class="feature">
+      <div class="record">♫</div>
+      <div><b>Your personal music space</b><p>Play local tracks offline, or find music through YouTube.</p></div>
+    </div>
+    <div class="quick-grid">
+      <button class="quick" data-go="youtube"><span>▶</span><b>Find on YouTube</b><small>Search songs and artists</small></button>
+      <button class="quick" data-go="library"><span>♫</span><b>Play my music</b><small>Choose audio files</small></button>
+    </div>
+    <p class="note">Tip: Add audio files stored on your phone to listen without an internet connection.</p>
+  </section>
+
+  <section id="youtube" class="panel">
+    <div class="section-head"><h2>YouTube discovery</h2><span class="tag">ONLINE</span></div>
+    <p class="muted">Search YouTube and open results in YouTube's official experience.</p>
+    <form id="ytForm" class="search">
+      <input id="ytQuery" placeholder="Search songs, artists, mixes…" autocomplete="off" required>
+      <button type="submit">Search</button>
+    </form>
+    <div class="youtube-card"><div class="yt-logo">▶</div><div><b>Continue on YouTube</b><small>Playback follows YouTube's own features and terms.</small></div></div>
+  </section>
+
+  <section id="library" class="panel">
+    <div class="section-head"><h2>My music</h2><span class="tag">OFFLINE</span></div>
+    <label class="file-pick">＋ Choose audio files<input id="audioFiles" type="file" accept="audio/*" multiple></label>
+    <p class="muted small">Choose MP3 or other supported audio files saved on your device. Keep the originals on your phone; this app plays the selected files.</p>
+    <ul id="trackList" class="tracks"><li class="empty">Your selected tracks will appear here.</li></ul>
+  </section>
+</main>
+
+<footer class="player" id="player">
+  <div class="track-info"><div class="mini-disc">♫</div><div><b id="trackName">Nothing playing</b><small id="trackStatus">Choose a track from My music</small></div></div>
+  <audio id="audio" controls></audio>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
